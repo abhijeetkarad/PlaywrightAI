@@ -1,0 +1,30 @@
+[INFO] Test started: Apply invalid promo code @PromoCode
+[STEP] Navigate to home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/
+[INFO] Navigation successful
+[STEP] Add first product to cart
+[INTERACTION] 🖱️ Click ADD TO CART button
+[INFO] First product added to cart
+[STEP] Open cart and proceed to checkout
+[INTERACTION] 🖱️ Click cart icon
+[INFO] Cart opened
+[INTERACTION] 🖱️ Click PROCEED TO CHECKOUT button
+[INFO] Checkout initiated
+[STEP] Record initial total amount
+[DATA] 📊 Initial total amount | {"total":"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"}
+[INFO] Initial total recorded
+[STEP] Attempt to apply invalid promo code
+[INTERACTION] 🖱️ Click promo code input field
+[INTERACTION] 🖱️ Enter invalid promo code | promo-input | invalidcode123
+[DATA] 📊 Invalid promo code entered | {"code":"invalidcode123"}
+[INTERACTION] 🖱️ Click Apply button
+[INFO] Invalid promo code attempt completed
+[STEP] Verify discount remains 0%
+[DATA] 📊 Discount after invalid code | {"value":"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"}
+[ASSERTION] ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order
+[INFO] Discount correctly remains at 0%
+[STEP] Verify total amount unchanged
+[DATA] 📊 Total amount comparison | {"initial":"120","final":"120"}
+[ASSERTION] ✓ Total amount unchanged | Expected: 120 | Actual: 120
+[INFO] Total amount correctly remains unchanged
+[INFO] Invalid promo code test completed successfully

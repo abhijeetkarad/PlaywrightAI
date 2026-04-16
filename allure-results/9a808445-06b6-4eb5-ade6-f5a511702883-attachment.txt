@@ -1,0 +1,35 @@
+[INFO] Test started: Complete order with country selection @PromoCode
+[STEP] Navigate to home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/
+[INFO] Navigation successful
+[STEP] Add first product to cart
+[INTERACTION] 🖱️ Click ADD TO CART button
+[INFO] Product added to cart
+[STEP] Proceed through cart to checkout
+[INTERACTION] 🖱️ Click cart icon
+[INFO] Cart opened
+[INTERACTION] 🖱️ Click PROCEED TO CHECKOUT button
+[INFO] Checkout page loaded
+[STEP] Click Place Order button
+[INTERACTION] 🖱️ Click Place Order button
+[INFO] Place Order clicked
+[STEP] Verify country selection page displayed
+[ASSERTION] ✓ URL contains country route | Expected: #/country
+[ASSERTION] ✓ Choose Country text visible
+[INFO] Country selection page verified
+[STEP] Select India from country dropdown
+[INTERACTION] 🖱️ Open country dropdown
+[INTERACTION] 🖱️ Select | country-dropdown | India
+[DATA] 📊 Country selected | {"country":"India"}
+[INFO] India selected from dropdown
+[STEP] Accept Terms & Conditions
+[INTERACTION] 🖱️ Check Terms & Conditions checkbox
+[ASSERTION] ✓ Terms & Conditions checkbox checked
+[INFO] Terms & Conditions accepted
+[STEP] Click Proceed button to complete order
+[INTERACTION] 🖱️ Click Proceed button
+[INFO] Proceed button clicked
+[STEP] Verify order completion
+[DATA] 📊 Final page URL | {"url":"https://rahulshettyacademy.com/seleniumPractise/#/country"}
+[INFO] Order process completed successfully
+[INFO] Complete order with country selection test completed successfully

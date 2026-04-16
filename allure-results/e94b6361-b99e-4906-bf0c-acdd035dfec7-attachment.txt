@@ -1,0 +1,18 @@
+[INFO] Test started: Apply valid promo code @PromoCode
+[STEP] Navigate to GreenKart home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/
+[INFO] Navigation successful
+[STEP] Search for Tomato
+[INTERACTION] 🖱️ Click search box
+[INTERACTION] 🖱️ Enter search query | search-keyword | Brocolli
+[INFO] Search for Tomato executed
+[STEP] Add Tomato to cart
+[INTERACTION] 🖱️ Click ADD TO CART button | tomato-add-btn
+[DATA] 📊 Product added to cart | {"product":"Tomato","price":"₹16"}
+[STEP] Open cart and proceed to checkout
+[INTERACTION] 🖱️ Click cart icon
+[INFO] Cart opened
+[INTERACTION] 🖱️ Click PROCEED TO CHECKOUT button
+[INFO] Checkout process initiated
+[STEP] Verify cart page displays Tomato product
+[ASSERTION] ✗ Tomato product visible in cart

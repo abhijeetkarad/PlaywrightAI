@@ -1,0 +1,15 @@
+2026-04-13 21:10:33 [info]: Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:33 [info]: Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:33 [info]: Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/ {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:35 [info]: Apply valid promo code @PromoCode: Logs attached to Allure report {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:35 [info]: Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode {
+  "service": "playwright-tests"
+}

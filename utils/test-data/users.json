@@ -1,0 +1,66 @@
+{
+  "testUsers": [
+    {
+      "id": "user_001",
+      "email": "testuser1@automation.com",
+      "password": "TestPass@123",
+      "firstName": "Test",
+      "lastName": "User One",
+      "role": "customer",
+      "isActive": true
+    },
+    {
+      "id": "user_002",
+      "email": "testuser2@automation.com",
+      "password": "TestPass@456",
+      "firstName": "Test",
+      "lastName": "User Two",
+      "role": "customer",
+      "isActive": true
+    },
+    {
+      "id": "user_003",
+      "email": "automation.user@test.com",
+      "password": "AutoTest@789",
+      "firstName": "Automation",
+      "lastName": "User",
+      "role": "customer",
+      "isActive": true
+    },
+    {
+      "id": "user_004",
+      "email": "qa.tester@test.com",
+      "password": "QATest@101",
+      "firstName": "QA",
+      "lastName": "Tester",
+      "role": "tester",
+      "isActive": true
+    },
+    {
+      "id": "user_005",
+      "email": "valid.user@automation.com",
+      "password": "ValidPass@202",
+      "firstName": "Valid",
+      "lastName": "User",
+      "role": "customer",
+      "isActive": true
+    }
+  ],
+  "invalidCredentials": [
+    {
+      "email": "wrong@test.com",
+      "password": "WrongPass@123",
+      "description": "Non-existent user"
+    },
+    {
+      "email": "testuser1@automation.com",
+      "password": "WrongPassword",
+      "description": "Correct email, wrong password"
+    },
+    {
+      "email": "invalid@email",
+      "password": "AnyPass@123",
+      "description": "Invalid email format"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]: GREENKART
+      - link "Join Rahul Shetty for a QA Career Meetup in CHENNAI — Book Your Spot" [ref=e7] [cursor=pointer]:
+        - /url: http://qasummit.org/
+      - link "Join Rahul Shetty for a QA Career Meetup in CHENNAI — Book Your Spot" [ref=e8] [cursor=pointer]:
+        - /url: http://qasummit.org/
+  - generic [ref=e10]:
+    - table [ref=e11]:
+      - rowgroup [ref=e12]:
+        - row "# Product Name Quantiry Price Total" [ref=e13]:
+          - cell "#" [ref=e14]
+          - cell "Product Name" [ref=e15]
+          - cell "Quantiry" [ref=e16]
+          - cell "Price" [ref=e17]
+          - cell "Total" [ref=e18]
+      - rowgroup [ref=e19]:
+        - row "Brocolli - 1 Kg 1 120 120" [ref=e20]:
+          - cell [ref=e21]:
+            - img [ref=e22]
+          - cell "Brocolli - 1 Kg" [ref=e23]:
+            - paragraph [ref=e24]: Brocolli - 1 Kg
+          - cell "1" [ref=e25]:
+            - paragraph [ref=e26]: "1"
+          - cell "120" [ref=e27]:
+            - paragraph [ref=e28]: "120"
+          - cell "120" [ref=e29]:
+            - paragraph [ref=e30]: "120"
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - textbox "Enter promo code" [ref=e33]
+        - button "Apply" [ref=e34] [cursor=pointer]
+      - text: "No. of Items : 1"
+      - text: "Total Amount :"
+      - generic [ref=e35]: "120"
+      - text: "Discount : 0%"
+      - text: "Total After Discount : 120"
+      - button "Place Order" [ref=e36] [cursor=pointer]
+```

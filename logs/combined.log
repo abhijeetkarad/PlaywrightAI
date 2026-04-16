@@ -1,0 +1,790 @@
+{"level":"info","message":"Test initialized: Checkout Process Test","service":"playwright-tests","timestamp":"2026-04-13 11:52:19"}
+{"level":"info","message":"Test initialized: Checkout Process Test","service":"playwright-tests","timestamp":"2026-04-13 11:52:19"}
+{"level":"info","message":"Test initialized: Checkout Process Test","service":"playwright-tests","timestamp":"2026-04-13 11:52:19"}
+{"level":"info","message":"➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:19"}
+{"level":"info","message":"🔗 Navigating to https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 11:52:19"}
+{"level":"info","message":"➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:20"}
+{"level":"info","message":"🔗 Navigating to https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 11:52:20"}
+{"level":"info","message":"➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:20"}
+{"level":"info","message":"🔗 Navigating to https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 11:52:20"}
+{"level":"info","message":"Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"✓ Step passed: Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"🖱️  Click search box","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"🖱️  Enter search query - search-keyword - tomato","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"✓ Step passed: Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"🖱️  Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"✓ Step passed: Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"🖱️  Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 11:52:23"}
+{"level":"info","message":"Product added to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"✓ Step passed: Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"➤ Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"✓ Step passed: Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click ADD TO CART button - tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"First product added to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"✓ Step passed: Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"Cart opened","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"Data validation: Product added to cart","price":"₹16","product":"Tomato","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"✓ Step passed: Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"Cart opened","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"🖱️  Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 11:52:24"}
+{"level":"info","message":"Checkout page loaded","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"✓ Step passed: Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"➤ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"🖱️  Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"Checkout initiated","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"✓ Step passed: Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"➤ Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 11:52:25"}
+{"level":"info","message":"Data validation: Initial total amount","service":"playwright-tests","timestamp":"2026-04-13 11:52:26","total":"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"}
+{"level":"info","message":"Initial total recorded","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"✓ Step passed: Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"➤ Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"🖱️  Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"🖱️  Enter invalid promo code - promo-input - invalidcode123","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"code":"invalidcode123","level":"info","message":"Data validation: Invalid promo code entered","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"🖱️  Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"Place Order clicked","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"✓ Step passed: Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"➤ Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"✓ Assertion: URL contains country route","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"✓ Assertion: Choose Country text visible","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"Country selection page verified","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"✓ Step passed: Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"➤ Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"🖱️  Open country dropdown","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"level":"info","message":"🖱️  Select - country-dropdown - India","service":"playwright-tests","timestamp":"2026-04-13 11:52:26"}
+{"country":"India","level":"info","message":"Data validation: Country selected","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"India selected from dropdown","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"✓ Step passed: Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"➤ Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"🖱️  Check Terms & Conditions checkbox","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"✓ Assertion: Terms & Conditions checkbox checked","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"Terms & Conditions accepted","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"✓ Step passed: Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"➤ Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"🖱️  Click Proceed button","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"Cart opened","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"🖱️  Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 11:52:27"}
+{"level":"info","message":"Proceed button clicked","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Step passed: Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"➤ Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Data validation: Final page URL","service":"playwright-tests","timestamp":"2026-04-13 11:52:28","url":"https://rahulshettyacademy.com/seleniumPractise/#/country"}
+{"level":"info","message":"Order process completed successfully","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Step passed: Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Complete order with country selection test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Test completed - logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Step passed: Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Assertion: Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Assertion: Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"✓ Step passed: Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"🖱️  Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 11:52:28"}
+{"level":"info","message":"🖱️  Enter promo code - promo-input - rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"code":"rahulshettyacademy","level":"info","message":"Data validation: Promo code entered","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"🖱️  Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"✓ Step passed: Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"✗ Assertion: Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 11:52:29"}
+{"level":"info","message":"Invalid promo code attempt completed","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"✓ Step passed: Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"➤ Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Data validation: Discount after invalid code","service":"playwright-tests","timestamp":"2026-04-13 11:52:31","value":"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"}
+{"level":"info","message":"✓ Assertion: Discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Discount correctly remains at 0%","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"✓ Step passed: Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"➤ Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"final":"120","initial":"120","level":"info","message":"Data validation: Total amount comparison","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"✓ Assertion: Total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Total amount correctly remains unchanged","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"✓ Step passed: Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Invalid promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Test completed - logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 11:52:31"}
+{"level":"info","message":"Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"✓ Step passed: Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Data validation: Discount percentage","service":"playwright-tests","timestamp":"2026-04-13 11:52:34","value":"10%"}
+{"level":"info","message":"✓ Assertion: Discount is 10%","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"✓ Step passed: Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Data validation: Total after discount","service":"playwright-tests","timestamp":"2026-04-13 11:52:34","value":"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order"}
+{"level":"info","message":"✓ Assertion: Total after discount is ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"✓ Step passed: Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Test completed - logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 11:52:34"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test started: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test started: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 13:09:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | tomato","service":"playwright-tests","timestamp":"2026-04-13 13:09:50"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: First product added to cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Product added to cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 13:09:51"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Checkout initiated","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Initial total amount | {\"total\":\"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Initial total recorded","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Enter invalid promo code | promo-input | invalidcode123","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Invalid promo code entered | {\"code\":\"invalidcode123\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 13:09:52"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Checkout page loaded","service":"playwright-tests","timestamp":"2026-04-13 13:09:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 13:09:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 13:09:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Place Order clicked","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ URL contains country route | Expected: #/country","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Choose Country text visible","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Country selection page verified","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Open country dropdown","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Select | country-dropdown | India","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Country selected | {\"country\":\"India\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: India selected from dropdown","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Check Terms & Conditions checkbox","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Terms & Conditions checkbox checked","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Terms & Conditions accepted","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Proceed button","service":"playwright-tests","timestamp":"2026-04-13 13:09:54"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Proceed button clicked","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Final page URL | {\"url\":\"https://rahulshettyacademy.com/seleniumPractise/#/country\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Order process completed successfully","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Complete order with country selection test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test completed: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:09:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 13:09:56"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code attempt completed","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Discount after invalid code | {\"value\":\"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Discount correctly remains at 0%","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Total amount comparison | {\"initial\":\"120\",\"final\":\"120\"}","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Total amount unchanged | Expected: 120 | Actual: 120","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Total amount correctly remains unchanged","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test completed: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:09:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 13:10:01"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test started: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test started: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 16:00:35"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | tomato","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: First product added to cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 16:00:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Product added to cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 16:00:53"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Checkout initiated","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Initial total amount | {\"total\":\"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Initial total recorded","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 16:00:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Enter invalid promo code | promo-input | invalidcode123","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Invalid promo code entered | {\"code\":\"invalidcode123\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Checkout page loaded","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 16:00:55"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Place Order clicked","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ URL contains country route | Expected: #/country","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Choose Country text visible","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Country selection page verified","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Open country dropdown","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Select | country-dropdown | India","service":"playwright-tests","timestamp":"2026-04-13 16:00:56"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Country selected | {\"country\":\"India\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: India selected from dropdown","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Check Terms & Conditions checkbox","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Terms & Conditions checkbox checked","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Terms & Conditions accepted","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Proceed button","service":"playwright-tests","timestamp":"2026-04-13 16:00:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Proceed button clicked","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Final page URL | {\"url\":\"https://rahulshettyacademy.com/seleniumPractise/#/country\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Order process completed successfully","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Complete order with country selection test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test completed: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 16:00:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 16:00:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 16:00:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 16:00:59"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code attempt completed","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Discount after invalid code | {\"value\":\"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Discount correctly remains at 0%","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Total amount comparison | {\"initial\":\"120\",\"final\":\"120\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Total amount unchanged | Expected: 120 | Actual: 120","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Total amount correctly remains unchanged","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test completed: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:01:00"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:01:04"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:01:09"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 16:01:09"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 16:01:09"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 16:01:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 16:01:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 16:01:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | tomato","service":"playwright-tests","timestamp":"2026-04-13 16:01:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 16:01:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 16:01:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 16:01:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 16:01:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 16:01:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 16:01:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 16:01:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 16:01:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 16:01:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test started: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test started: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:05:16"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | tomato","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: First product added to cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:05:21"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Product added to cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:05:22"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Checkout initiated","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Initial total amount | {\"total\":\"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Initial total recorded","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Checkout page loaded","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Enter invalid promo code | promo-input | invalidcode123","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Invalid promo code entered | {\"code\":\"invalidcode123\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 19:05:23"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Place Order clicked","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ URL contains country route | Expected: #/country","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Choose Country text visible","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Country selection page verified","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Open country dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Select | country-dropdown | India","service":"playwright-tests","timestamp":"2026-04-13 19:05:24"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Country selected | {\"country\":\"India\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: India selected from dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Check Terms & Conditions checkbox","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Terms & Conditions checkbox checked","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Terms & Conditions accepted","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Proceed button","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:05:25"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Proceed button clicked","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Final page URL | {\"url\":\"https://rahulshettyacademy.com/seleniumPractise/#/country\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Order process completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Complete order with country selection test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test completed: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 19:05:26"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 19:05:27"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 19:05:27"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 19:05:27"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code attempt completed","service":"playwright-tests","timestamp":"2026-04-13 19:05:28"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 19:05:28"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Discount after invalid code | {\"value\":\"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:28"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order","service":"playwright-tests","timestamp":"2026-04-13 19:05:28"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Discount correctly remains at 0%","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Total amount comparison | {\"initial\":\"120\",\"final\":\"120\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Total amount unchanged | Expected: 120 | Actual: 120","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Total amount correctly remains unchanged","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test completed: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:29"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:05:32"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test started: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test started: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Navigate to home page","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 19:15:40"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Add first product to cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click ADD TO CART button","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Product added to cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Proceed through cart to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | tomato","service":"playwright-tests","timestamp":"2026-04-13 19:15:45"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: First product added to cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:15:46"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Checkout page loaded","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Place Order button","service":"playwright-tests","timestamp":"2026-04-13 19:15:47"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Checkout initiated","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Record initial total amount","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Initial total amount | {\"total\":\"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Initial total recorded","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Attempt to apply invalid promo code","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Enter invalid promo code | promo-input | invalidcode123","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Invalid promo code entered | {\"code\":\"invalidcode123\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Place Order clicked","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify country selection page displayed","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ URL contains country route | Expected: #/country","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Choose Country text visible","service":"playwright-tests","timestamp":"2026-04-13 19:15:48"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Country selection page verified","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Select India from country dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Open country dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Select | country-dropdown | India","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Country selected | {\"country\":\"India\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: India selected from dropdown","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Accept Terms & Conditions","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Check Terms & Conditions checkbox","service":"playwright-tests","timestamp":"2026-04-13 19:15:49"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ✓ Terms & Conditions checkbox checked","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Terms & Conditions accepted","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Click Proceed button to complete order","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 🖱️ Click Proceed button","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 19:15:50"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Proceed button clicked","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: ➤ Verify order completion","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: 📊 Final page URL | {\"url\":\"https://rahulshettyacademy.com/seleniumPractise/#/country\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Order process completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Complete order with country selection test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Complete order with country selection @PromoCode: Test completed: Complete order with country selection @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 19:15:51"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 19:15:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 19:15:52"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 19:15:52"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code attempt completed","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify discount remains 0%","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Discount after invalid code | {\"value\":\"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Discount correctly remains at 0%","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ➤ Verify total amount unchanged","service":"playwright-tests","timestamp":"2026-04-13 19:15:53"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: 📊 Total amount comparison | {\"initial\":\"120\",\"final\":\"120\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: ✓ Total amount unchanged | Expected: 120 | Actual: 120","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Total amount correctly remains unchanged","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Invalid promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply invalid promo code @PromoCode: Test completed: Apply invalid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:54"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 19:15:57"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:09:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:09:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:09:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:09:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:09:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:09:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Brocolli","service":"playwright-tests","timestamp":"2026-04-13 21:09:58"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 21:09:59"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 21:10:02"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 21:10:02"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 21:10:03"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 21:10:03"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 21:10:03"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:10:08"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:08"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:10:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:10:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Brocolli","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 21:10:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 21:10:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 21:10:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 21:10:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 21:10:18"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 21:10:18"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 21:10:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 21:10:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 21:10:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:10:24"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:24"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:27"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:10:27"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:10:27"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Brocolli","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:30"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:33"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:10:33"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:10:33"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:10:35"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:10:35"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:11:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:11:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:11:40"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:11:42"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:11:42"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:11:42"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:11:43"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 21:11:43"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 21:11:43"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 21:11:43"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 21:11:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 21:11:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 21:11:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 21:11:47"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 21:11:47"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 21:11:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:11:53"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:12:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:12:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:12:11"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:12:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:12:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:12:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:12:14"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 21:12:15"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 21:12:18"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 21:12:18"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 21:12:19"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 21:12:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 21:12:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 21:12:20"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:12:25"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:12:41"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page","service":"playwright-tests","timestamp":"2026-04-13 21:12:41"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/","service":"playwright-tests","timestamp":"2026-04-13 21:12:41"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Navigation successful","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Search for Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click search box","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Tomato","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Search for Tomato executed","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Add Tomato to cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn","service":"playwright-tests","timestamp":"2026-04-13 21:12:44"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Product added to cart | {\"product\":\"Tomato\",\"price\":\"₹16\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout","service":"playwright-tests","timestamp":"2026-04-13 21:12:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click cart icon","service":"playwright-tests","timestamp":"2026-04-13 21:12:45"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Cart opened","service":"playwright-tests","timestamp":"2026-04-13 21:12:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button","service":"playwright-tests","timestamp":"2026-04-13 21:12:48"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Checkout process initiated","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Tomato product visible in cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Tomato product verified in cart","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total Amount (₹16) visible","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total Amount verified","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Enter and apply promo code","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click promo code input field","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Enter promo code | promo-input | rahulshettyacademy","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Promo code entered | {\"code\":\"rahulshettyacademy\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 🖱️ Click Apply button","service":"playwright-tests","timestamp":"2026-04-13 21:12:49"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code applied","service":"playwright-tests","timestamp":"2026-04-13 21:12:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify promo code application success","service":"playwright-tests","timestamp":"2026-04-13 21:12:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✗ Success message \"Code applied ..!\" visible","service":"playwright-tests","timestamp":"2026-04-13 21:12:50"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code application confirmed","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify 10% discount applied","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Discount percentage | {\"value\":\"10%\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Discount is 10% | Expected: 10% | Actual: 10%","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 10% discount verified","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ➤ Verify total after discount (₹14.4)","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: 📊 Total after discount | {\"value\":\"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order\"}","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Total after discount verified - ₹14.4","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Promo code test completed successfully","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Logs attached to Allure report","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}
+{"level":"info","message":"Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode","service":"playwright-tests","timestamp":"2026-04-13 21:12:55"}

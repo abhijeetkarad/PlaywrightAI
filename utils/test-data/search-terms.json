@@ -1,0 +1,102 @@
+{
+  "searchTerms": {
+    "valid": [
+      {
+        "term": "tomato",
+        "expectedResults": 1,
+        "category": "vegetable",
+        "description": "Single product search"
+      },
+      {
+        "term": "brocolli",
+        "expectedResults": 1,
+        "category": "vegetable",
+        "description": "Single product search"
+      },
+      {
+        "term": "carrot",
+        "expectedResults": 1,
+        "category": "vegetable",
+        "description": "Single product search"
+      },
+      {
+        "term": "spinach",
+        "expectedResults": 1,
+        "category": "vegetable",
+        "description": "Single product search"
+      },
+      {
+        "term": "peas",
+        "expectedResults": 1,
+        "category": "vegetable",
+        "description": "Single product search"
+      },
+      {
+        "term": "vegetable",
+        "expectedResults": 9,
+        "category": "category",
+        "description": "Category search"
+      }
+    ],
+    "invalid": [
+      {
+        "term": "xyz12345",
+        "expectedResults": 0,
+        "description": "Random invalid search"
+      },
+      {
+        "term": "fakeproduct",
+        "expectedResults": 0,
+        "description": "Non-existent product"
+      },
+      {
+        "term": "notexist123",
+        "expectedResults": 0,
+        "description": "Completely invalid"
+      },
+      {
+        "term": "abc@#$",
+        "expectedResults": 0,
+        "description": "Special characters only"
+      }
+    ],
+    "edgeCases": [
+      {
+        "term": "!@#$%",
+        "type": "special_chars",
+        "shouldCrash": false,
+        "description": "Special characters"
+      },
+      {
+        "term": " ",
+        "type": "whitespace",
+        "shouldCrash": false,
+        "description": "Single space"
+      },
+      {
+        "term": "   ",
+        "type": "whitespace",
+        "shouldCrash": false,
+        "description": "Multiple spaces"
+      },
+      {
+        "term": "\\t",
+        "type": "whitespace",
+        "shouldCrash": false,
+        "description": "Tab character"
+      },
+      {
+        "term": "123",
+        "type": "numbers",
+        "shouldCrash": false,
+        "description": "Only numbers"
+      },
+      {
+        "term": "<script>",
+        "type": "xss",
+        "shouldCrash": false,
+        "description": "XSS pattern"
+      }
+    ]
+  }
+}

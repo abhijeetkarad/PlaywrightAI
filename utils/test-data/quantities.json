@@ -1,0 +1,69 @@
+{
+  "quantityRanges": {
+    "min": 1,
+    "max": 10,
+    "default": 1
+  },
+  "quantityTestCases": [
+    {
+      "id": "qty_001",
+      "name": "Single item",
+      "quantity": 1,
+      "category": "basic"
+    },
+    {
+      "id": "qty_002",
+      "name": "Small quantity",
+      "quantity": 2,
+      "category": "basic"
+    },
+    {
+      "id": "qty_003",
+      "name": "Medium quantity",
+      "quantity": 5,
+      "category": "basic"
+    },
+    {
+      "id": "qty_004",
+      "name": "Large quantity",
+      "quantity": 10,
+      "category": "edge"
+    },
+    {
+      "id": "qty_005",
+      "name": "Bulk purchase",
+      "quantity": 20,
+      "category": "edge"
+    }
+  ],
+  "incrementDecrementPatterns": [
+    {
+      "id": "pattern_001",
+      "increments": 1,
+      "decrements": 0,
+      "finalQuantity": 2,
+      "description": "Single increment"
+    },
+    {
+      "id": "pattern_002",
+      "increments": 2,
+      "decrements": 1,
+      "finalQuantity": 2,
+      "description": "Multiple increments with decrement"
+    },
+    {
+      "id": "pattern_003",
+      "increments": 3,
+      "decrements": 2,
+      "finalQuantity": 2,
+      "description": "More complex pattern"
+    },
+    {
+      "id": "pattern_004",
+      "increments": 5,
+      "decrements": 3,
+      "finalQuantity": 3,
+      "description": "Large quantity manipulation"
+    }
+  ]
+}

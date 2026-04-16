@@ -1,0 +1,7 @@
+[INFO] Test started: Apply valid promo code @PromoCode
+[STEP] Navigate to GreenKart home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/
+[INFO] Navigation successful
+[STEP] Search for Tomato
+[INTERACTION] 🖱️ Click search box
+[INTERACTION] 🖱️ Enter search query | search-keyword | Brocolli

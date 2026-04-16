@@ -1,0 +1,89 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Brocolli",
+      "price": 120,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_002",
+      "name": "Tomato",
+      "price": 16,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_003",
+      "name": "Carrot",
+      "price": 32,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_004",
+      "name": "Spinach",
+      "price": 40,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_005",
+      "name": "Peas",
+      "price": 80,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_006",
+      "name": "Potatoes",
+      "price": 32,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_007",
+      "name": "Cauliflower",
+      "price": 60,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_008",
+      "name": "Cucumber",
+      "price": 24,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_009",
+      "name": "Onion",
+      "price": 28,
+      "category": "vegetable",
+      "availability": true,
+      "searchable": true
+    },
+    {
+      "id": "prod_010",
+      "name": "Garlic",
+      "price": 80,
+      "category": "spice",
+      "availability": true,
+      "searchable": true
+    }
+  ],
+  "priceRanges": {
+    "budget": { "min": 16, "max": 40 },
+    "mid": { "min": 40, "max": 80 },
+    "premium": { "min": 80, "max": 150 }
+  }
+}

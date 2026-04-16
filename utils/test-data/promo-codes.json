@@ -1,0 +1,71 @@
+{
+  "promoCodes": [
+    {
+      "id": "promo_001",
+      "code": "rahulshettyacademy",
+      "discount": "10%",
+      "discountValue": 10,
+      "type": "percentage",
+      "isActive": true,
+      "expiryDate": "2026-12-31",
+      "description": "Classic promo code for Rahul Shetty Academy"
+    },
+    {
+      "id": "promo_002",
+      "code": "welcome20",
+      "discount": "20%",
+      "discountValue": 20,
+      "type": "percentage",
+      "isActive": true,
+      "expiryDate": "2026-12-31",
+      "description": "Welcome offer for new users"
+    },
+    {
+      "id": "promo_003",
+      "code": "summer25",
+      "discount": "25%",
+      "discountValue": 25,
+      "type": "percentage",
+      "isActive": true,
+      "expiryDate": "2026-08-31",
+      "description": "Summer mega sale discount"
+    },
+    {
+      "id": "promo_004",
+      "code": "discount50",
+      "discount": "₹50",
+      "discountValue": 50,
+      "type": "fixed",
+      "isActive": true,
+      "expiryDate": "2026-12-31",
+      "description": "Fixed ₹50 discount on orders"
+    },
+    {
+      "id": "promo_005",
+      "code": "spring15",
+      "discount": "15%",
+      "discountValue": 15,
+      "type": "percentage",
+      "isActive": true,
+      "expiryDate": "2026-05-31",
+      "description": "Spring festival discount"
+    },
+    {
+      "id": "promo_006",
+      "code": "expired2024",
+      "discount": "10%",
+      "discountValue": 10,
+      "type": "percentage",
+      "isActive": false,
+      "expiryDate": "2024-12-31",
+      "description": "Expired promo code for testing"
+    }
+  ],
+  "invalidCodes": [
+    "xyz12345",
+    "invalidcode",
+    "fakecode999",
+    "notexist123",
+    "expired2024"
+  ]
+}

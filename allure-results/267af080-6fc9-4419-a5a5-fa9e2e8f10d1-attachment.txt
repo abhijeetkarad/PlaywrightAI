@@ -1,0 +1,3 @@
+[INFO] Test started: Apply valid promo code @PromoCode
+[STEP] Navigate to GreenKart home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/

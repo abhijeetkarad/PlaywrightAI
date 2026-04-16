@@ -1,0 +1,111 @@
+2026-04-13 19:05:16 [info]: Complete order with country selection @PromoCode: Test started: Complete order with country selection @PromoCode {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:16 [info]: Complete order with country selection @PromoCode: ➤ Navigate to home page {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:16 [info]: Complete order with country selection @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/ {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:21 [info]: Complete order with country selection @PromoCode: Navigation successful {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:21 [info]: Complete order with country selection @PromoCode: ➤ Add first product to cart {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:21 [info]: Complete order with country selection @PromoCode: 🖱️ Click ADD TO CART button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:22 [info]: Complete order with country selection @PromoCode: Product added to cart {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:22 [info]: Complete order with country selection @PromoCode: ➤ Proceed through cart to checkout {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:22 [info]: Complete order with country selection @PromoCode: 🖱️ Click cart icon {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:22 [info]: Complete order with country selection @PromoCode: Cart opened {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:22 [info]: Complete order with country selection @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:23 [info]: Complete order with country selection @PromoCode: Checkout page loaded {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:23 [info]: Complete order with country selection @PromoCode: ➤ Click Place Order button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:23 [info]: Complete order with country selection @PromoCode: 🖱️ Click Place Order button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: Place Order clicked {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: ➤ Verify country selection page displayed {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: ✓ URL contains country route | Expected: #/country {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: ✓ Choose Country text visible {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: Country selection page verified {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: ➤ Select India from country dropdown {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: 🖱️ Open country dropdown {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:24 [info]: Complete order with country selection @PromoCode: 🖱️ Select | country-dropdown | India {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: 📊 Country selected | {"country":"India"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: India selected from dropdown {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: ➤ Accept Terms & Conditions {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: 🖱️ Check Terms & Conditions checkbox {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: ✓ Terms & Conditions checkbox checked {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: Terms & Conditions accepted {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: ➤ Click Proceed button to complete order {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:25 [info]: Complete order with country selection @PromoCode: 🖱️ Click Proceed button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: Proceed button clicked {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: ➤ Verify order completion {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: 📊 Final page URL | {"url":"https://rahulshettyacademy.com/seleniumPractise/#/country"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: Order process completed successfully {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: Complete order with country selection test completed successfully {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: Logs attached to Allure report {
+  "service": "playwright-tests"
+}
+2026-04-13 19:05:26 [info]: Complete order with country selection @PromoCode: Test completed: Complete order with country selection @PromoCode {
+  "service": "playwright-tests"
+}

@@ -1,0 +1,39 @@
+[INFO] Test started: Apply valid promo code @PromoCode
+[STEP] Navigate to GreenKart home page
+[NAVIGATION] 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/
+[INFO] Navigation successful
+[STEP] Search for Tomato
+[INTERACTION] 🖱️ Click search box
+[INTERACTION] 🖱️ Enter search query | search-keyword | Tomato
+[INFO] Search for Tomato executed
+[STEP] Add Tomato to cart
+[INTERACTION] 🖱️ Click ADD TO CART button | tomato-add-btn
+[DATA] 📊 Product added to cart | {"product":"Tomato","price":"₹16"}
+[STEP] Open cart and proceed to checkout
+[INTERACTION] 🖱️ Click cart icon
+[INFO] Cart opened
+[INTERACTION] 🖱️ Click PROCEED TO CHECKOUT button
+[INFO] Checkout process initiated
+[STEP] Verify cart page displays Tomato product
+[ASSERTION] ✓ Tomato product visible in cart
+[INFO] Tomato product verified in cart
+[ASSERTION] ✓ Total Amount (₹16) visible
+[INFO] Total Amount verified
+[STEP] Enter and apply promo code
+[INTERACTION] 🖱️ Click promo code input field
+[INTERACTION] 🖱️ Enter promo code | promo-input | rahulshettyacademy
+[DATA] 📊 Promo code entered | {"code":"rahulshettyacademy"}
+[INTERACTION] 🖱️ Click Apply button
+[INFO] Promo code applied
+[STEP] Verify promo code application success
+[ASSERTION] ✗ Success message "Code applied ..!" visible
+[INFO] Promo code application confirmed
+[STEP] Verify 10% discount applied
+[DATA] 📊 Discount percentage | {"value":"10%"}
+[ASSERTION] ✓ Discount is 10% | Expected: 10% | Actual: 10%
+[INFO] 10% discount verified
+[STEP] Verify total after discount (₹14.4)
+[DATA] 📊 Total after discount | {"value":"    ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order"}
+[ASSERTION] ✓ Total after discount is ₹14.4 | Expected: 14.4 | Actual:     ApplyCode applied ..!No. of Items     : 1 Total Amount     : 16 Discount          : 10%Total After Discount : 14.4Place Order
+[INFO] Total after discount verified - ₹14.4
+[INFO] Promo code test completed successfully

@@ -1,0 +1,60 @@
+2026-04-13 21:09:55 [info]: Apply valid promo code @PromoCode: Test started: Apply valid promo code @PromoCode {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:55 [info]: Apply valid promo code @PromoCode: ➤ Navigate to GreenKart home page {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:55 [info]: Apply valid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/ {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:58 [info]: Apply valid promo code @PromoCode: Navigation successful {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:58 [info]: Apply valid promo code @PromoCode: ➤ Search for Tomato {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:58 [info]: Apply valid promo code @PromoCode: 🖱️ Click search box {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:58 [info]: Apply valid promo code @PromoCode: 🖱️ Enter search query | search-keyword | Brocolli {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: Search for Tomato executed {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: ➤ Add Tomato to cart {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: 🖱️ Click ADD TO CART button | tomato-add-btn {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: 📊 Product added to cart | {"product":"Tomato","price":"₹16"} {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: ➤ Open cart and proceed to checkout {
+  "service": "playwright-tests"
+}
+2026-04-13 21:09:59 [info]: Apply valid promo code @PromoCode: 🖱️ Click cart icon {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:02 [info]: Apply valid promo code @PromoCode: Cart opened {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:02 [info]: Apply valid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:03 [info]: Apply valid promo code @PromoCode: Checkout process initiated {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:03 [info]: Apply valid promo code @PromoCode: ➤ Verify cart page displays Tomato product {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:03 [info]: Apply valid promo code @PromoCode: ✗ Tomato product visible in cart {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:08 [info]: Apply valid promo code @PromoCode: Logs attached to Allure report {
+  "service": "playwright-tests"
+}
+2026-04-13 21:10:08 [info]: Apply valid promo code @PromoCode: Test completed: Apply valid promo code @PromoCode {
+  "service": "playwright-tests"
+}

@@ -1,0 +1,240 @@
+Error occurred while fetching price for product 1: locator.textContent: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.product').first().locator('p:has-text("₹")').first()
+
+    at C:\Users\Abhijeet\OneDrive\Documents\Playwright notes\PlaywrightAI\tests\product-browsing\advanced-scenarios.spec.ts:21:98 {
+  name: 'TimeoutError',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts',
+      line: 21,
+      column: 98
+    },
+    category: 'pw:api',
+    title: `Get text content locator('.product').first().locator('p:has-text("₹")').first()`,
+    apiName: 'locator.textContent',
+    params: {
+      selector: '.product >> nth=0 >> p:has-text("₹") >> nth=0',
+      strict: true,
+      timeout: 2000
+    },
+    group: 'getter',
+    stepId: 'pw:api@38',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@38',
+      _title: `Get text content locator('.product').first().locator('p:has-text("₹")').first()`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1776337395005,
+    error: {
+      message: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').first().locator('p:has-text("₹")').first()\x1B[22m\n`,
+      stack: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').first().locator('p:has-text("₹")').first()\x1B[22m\n` +
+        '\n' +
+        '    at C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts:21:98',
+      cause: undefined
+    }
+  }
+}
+Error occurred while fetching price for product 2: locator.textContent: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.product').nth(1).locator('p:has-text("₹")').first()
+
+    at C:\Users\Abhijeet\OneDrive\Documents\Playwright notes\PlaywrightAI\tests\product-browsing\advanced-scenarios.spec.ts:21:98 {
+  name: 'TimeoutError',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts',
+      line: 21,
+      column: 98
+    },
+    category: 'pw:api',
+    title: `Get text content locator('.product').nth(1).locator('p:has-text("₹")').first()`,
+    apiName: 'locator.textContent',
+    params: {
+      selector: '.product >> nth=1 >> p:has-text("₹") >> nth=0',
+      strict: true,
+      timeout: 2000
+    },
+    group: 'getter',
+    stepId: 'pw:api@39',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@39',
+      _title: `Get text content locator('.product').nth(1).locator('p:has-text("₹")').first()`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1776337397037,
+    error: {
+      message: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(1).locator('p:has-text("₹")').first()\x1B[22m\n`,
+      stack: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(1).locator('p:has-text("₹")').first()\x1B[22m\n` +
+        '\n' +
+        '    at C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts:21:98',
+      cause: undefined
+    }
+  }
+}
+Error occurred while fetching price for product 3: locator.textContent: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.product').nth(2).locator('p:has-text("₹")').first()
+
+    at C:\Users\Abhijeet\OneDrive\Documents\Playwright notes\PlaywrightAI\tests\product-browsing\advanced-scenarios.spec.ts:21:98 {
+  name: 'TimeoutError',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts',
+      line: 21,
+      column: 98
+    },
+    category: 'pw:api',
+    title: `Get text content locator('.product').nth(2).locator('p:has-text("₹")').first()`,
+    apiName: 'locator.textContent',
+    params: {
+      selector: '.product >> nth=2 >> p:has-text("₹") >> nth=0',
+      strict: true,
+      timeout: 2000
+    },
+    group: 'getter',
+    stepId: 'pw:api@40',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@40',
+      _title: `Get text content locator('.product').nth(2).locator('p:has-text("₹")').first()`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1776337399055,
+    error: {
+      message: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(2).locator('p:has-text("₹")').first()\x1B[22m\n`,
+      stack: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(2).locator('p:has-text("₹")').first()\x1B[22m\n` +
+        '\n' +
+        '    at C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts:21:98',
+      cause: undefined
+    }
+  }
+}
+Error occurred while fetching price for product 4: locator.textContent: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.product').nth(3).locator('p:has-text("₹")').first()
+
+    at C:\Users\Abhijeet\OneDrive\Documents\Playwright notes\PlaywrightAI\tests\product-browsing\advanced-scenarios.spec.ts:21:98 {
+  name: 'TimeoutError',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts',
+      line: 21,
+      column: 98
+    },
+    category: 'pw:api',
+    title: `Get text content locator('.product').nth(3).locator('p:has-text("₹")').first()`,
+    apiName: 'locator.textContent',
+    params: {
+      selector: '.product >> nth=3 >> p:has-text("₹") >> nth=0',
+      strict: true,
+      timeout: 2000
+    },
+    group: 'getter',
+    stepId: 'pw:api@41',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@41',
+      _title: `Get text content locator('.product').nth(3).locator('p:has-text("₹")').first()`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1776337401071,
+    error: {
+      message: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(3).locator('p:has-text("₹")').first()\x1B[22m\n`,
+      stack: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(3).locator('p:has-text("₹")').first()\x1B[22m\n` +
+        '\n' +
+        '    at C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts:21:98',
+      cause: undefined
+    }
+  }
+}
+Error occurred while fetching price for product 5: locator.textContent: Timeout 2000ms exceeded.
+Call log:
+  - waiting for locator('.product').nth(4).locator('p:has-text("₹")').first()
+
+    at C:\Users\Abhijeet\OneDrive\Documents\Playwright notes\PlaywrightAI\tests\product-browsing\advanced-scenarios.spec.ts:21:98 {
+  name: 'TimeoutError',
+  Symbol(step): {
+    location: {
+      file: 'C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts',
+      line: 21,
+      column: 98
+    },
+    category: 'pw:api',
+    title: `Get text content locator('.product').nth(4).locator('p:has-text("₹")').first()`,
+    apiName: 'locator.textContent',
+    params: {
+      selector: '.product >> nth=4 >> p:has-text("₹") >> nth=0',
+      strict: true,
+      timeout: 2000
+    },
+    group: 'getter',
+    stepId: 'pw:api@42',
+    boxedStack: undefined,
+    steps: [],
+    attachmentIndices: [],
+    info: TestStepInfoImpl {
+      annotations: [],
+      _testInfo: [TestInfoImpl],
+      _stepId: 'pw:api@42',
+      _title: `Get text content locator('.product').nth(4).locator('p:has-text("₹")').first()`,
+      _parentStep: undefined,
+      skip: [Function (anonymous)]
+    },
+    complete: [Function: complete],
+    endWallTime: 1776337403080,
+    error: {
+      message: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(4).locator('p:has-text("₹")').first()\x1B[22m\n`,
+      stack: 'TimeoutError: locator.textContent: Timeout 2000ms exceeded.\n' +
+        'Call log:\n' +
+        `\x1B[2m  - waiting for locator('.product').nth(4).locator('p:has-text("₹")').first()\x1B[22m\n` +
+        '\n' +
+        '    at C:\\Users\\Abhijeet\\OneDrive\\Documents\\Playwright notes\\PlaywrightAI\\tests\\product-browsing\\advanced-scenarios.spec.ts:21:98',
+      cause: undefined
+    }
+  }
+}

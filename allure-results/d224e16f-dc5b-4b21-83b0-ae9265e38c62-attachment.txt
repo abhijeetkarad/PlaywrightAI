@@ -1,0 +1,96 @@
+2026-04-13 19:15:40 [info]: Apply invalid promo code @PromoCode: Test started: Apply invalid promo code @PromoCode {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:40 [info]: Apply invalid promo code @PromoCode: ➤ Navigate to home page {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:40 [info]: Apply invalid promo code @PromoCode: 🔗 GreenKart | https://rahulshettyacademy.com/seleniumPractise/#/ {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:45 [info]: Apply invalid promo code @PromoCode: Navigation successful {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:45 [info]: Apply invalid promo code @PromoCode: ➤ Add first product to cart {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:45 [info]: Apply invalid promo code @PromoCode: 🖱️ Click ADD TO CART button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:46 [info]: Apply invalid promo code @PromoCode: First product added to cart {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:46 [info]: Apply invalid promo code @PromoCode: ➤ Open cart and proceed to checkout {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:46 [info]: Apply invalid promo code @PromoCode: 🖱️ Click cart icon {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:46 [info]: Apply invalid promo code @PromoCode: Cart opened {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:46 [info]: Apply invalid promo code @PromoCode: 🖱️ Click PROCEED TO CHECKOUT button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: Checkout initiated {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: ➤ Record initial total amount {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: 📊 Initial total amount | {"total":"    ApplyNo. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: Initial total recorded {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: ➤ Attempt to apply invalid promo code {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: 🖱️ Click promo code input field {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: 🖱️ Enter invalid promo code | promo-input | invalidcode123 {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: 📊 Invalid promo code entered | {"code":"invalidcode123"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:48 [info]: Apply invalid promo code @PromoCode: 🖱️ Click Apply button {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: Invalid promo code attempt completed {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: ➤ Verify discount remains 0% {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: 📊 Discount after invalid code | {"value":"    ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: ✓ Discount remains 0% | Expected: 0% | Actual:     ApplyInvalid code ..!No. of Items     : 1 Total Amount     : 120 Discount          : 0%Total After Discount : 120Place Order {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: Discount correctly remains at 0% {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:53 [info]: Apply invalid promo code @PromoCode: ➤ Verify total amount unchanged {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: 📊 Total amount comparison | {"initial":"120","final":"120"} {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: ✓ Total amount unchanged | Expected: 120 | Actual: 120 {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: Total amount correctly remains unchanged {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: Invalid promo code test completed successfully {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: Logs attached to Allure report {
+  "service": "playwright-tests"
+}
+2026-04-13 19:15:54 [info]: Apply invalid promo code @PromoCode: Test completed: Apply invalid promo code @PromoCode {
+  "service": "playwright-tests"
+}
